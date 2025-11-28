@@ -31,7 +31,7 @@ func String2Float(s string) float64 {
 }
 func TestCSVload(t *testing.T) {
 
-	csvpath := "datafiles/sensors.csv"
+	csvpath := "testfiles/sensors.csv"
 	dataset, err := CSVload(csvpath)
 	if err != nil {
 		t.Error(err)
