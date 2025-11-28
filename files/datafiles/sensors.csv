@@ -1,0 +1,31 @@
+Sensor;Name;x (mm);y (mm);z (mm)
+Strain gauge;JD1;1688;75;1490
+Strain gauge;JD2;1488;75;1490
+Strain gauge;JD3;1488;75;1290
+Strain gauge;JD4;2088;75;1090
+Strain gauge;JD5;1888;75;1090
+Strain gauge;JD6;1688;75;1090
+Strain gauge;JD7;1488;75;1090
+Strain gauge;JD8;1288;75;1090
+Strain gauge;JD9;1088;75;1090
+Strain gauge;JD10;1888;75;890
+Strain gauge;JD11;1488;75;890
+Strain gauge;JD12;1688;75;690
+Strain gauge;JD13;1288;250;1290
+Strain gauge;JD14;1688;250;1290
+Strain gauge;JD15;1288;250;890
+Strain gauge;JD16;1688;250;890
+Strain gauge;JD17;2088;250;890
+Strain gauge;JD18;1288;250;490
+Strain gauge;JD19;1688;250;490
+PT100;PT1;1388;50;1490
+PT100;PT2;1888;50;1390
+PT100;PT3;1588;50;1390
+PT100;PT4;1588;50;1190
+PT100;PT5;2088;50;990
+PT100;PT6;1888;50;790
+Vibrating wire;TS1;1788;170-270;1190
+Vibrating wire;TS2;1488;550-650;1215
+Vibrating wire;TS3;1888;450-550;1015
+Vibrating wire;TS4;1788;170-270;790
+Vibrating wire;TS5;1488;450-550;810

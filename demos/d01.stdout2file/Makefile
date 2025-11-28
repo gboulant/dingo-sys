@@ -2,7 +2,7 @@ build:
 	@go build
 
 test: build
-	@./stdout2file
+	@./d01.stdout2file
 
 clean:
 	@go clean

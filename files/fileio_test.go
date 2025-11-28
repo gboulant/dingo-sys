@@ -2,7 +2,6 @@ package files
 
 import (
 	"fmt"
-	"os"
 	"testing"
 )
 
@@ -13,7 +12,7 @@ hello 3`
 
 func TestNewFileWriter(t *testing.T) {
 	path := "output.TestNewFileWriter.txt"
-	fw, err := NewFileWriterWithFlag(path, os.O_CREATE|os.O_WRONLY) // to start with a void file
+	fw, err := NewFileWriter(path) // to start with a void file
 	if err != nil {
 		t.Fatal(err)
 	}
