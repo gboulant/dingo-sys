@@ -1,6 +1,6 @@
 # stdout - handle the stdout/stderr stream
 
-**contact**: [Guillaume Boulant](mailto:gboulant@gmail.com?subject=dingo-stdrw)
+**contact**: [Guillaume Boulant](mailto:gboulant@gmail.com?subject=dingo-sys)
 
 The stdout package provides tools to handle the stdout and stderr
 streams. A typical use case is to redirect the standard output (stdout)
